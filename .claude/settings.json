@@ -10,6 +10,17 @@
           }
         ]
       }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"~/.claude/hooks/post-write-cs-encoding.ps1\""
+          }
+        ]
+      }
     ]
   },
   "statusLine": {
